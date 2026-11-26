@@ -1,0 +1,9 @@
+--Level Goal
+There is no information for this level, intentionally.
+
+--My Idea
+I saw a setuid binary and used ltrace to see the shared libraries, I put "test" as a password and it compared to the actual password.
+I exited the ltrace and put the password an gave me a bash with leviathan2 access.
+
+--Key
+[REDACTED]

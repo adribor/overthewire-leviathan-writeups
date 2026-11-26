@@ -1,0 +1,9 @@
+--Level Goal
+There is no information for this level, intentionally.
+
+--My Idea
+I searched for any file in the home directory and found a dir called ".backup" and inside "bookmarks.html".
+Using "grep" I found the password.
+
+--Key
+[REDACTED]

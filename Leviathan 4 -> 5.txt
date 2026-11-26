@@ -1,0 +1,9 @@
+--Level Goal
+There is no information for this level, intentionally.
+
+--My Idea
+There was a directory called ".trash" so I entered and found a setuid binary called "bin".
+The setuid print the password for leviathan5 in binary code so I just translated in ASCII and got the key.
+
+--Key
+[READACTED]

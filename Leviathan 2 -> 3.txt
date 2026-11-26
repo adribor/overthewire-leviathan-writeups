@@ -1,0 +1,10 @@
+--Level Goal
+There is no information for this level, intentionally.
+
+--My Idea
+I opened the setuid with "ltrace" with the command "ltrace ./printfile /etc/motd" and saw that it firstly check for the access and then call system("/bin/cat /etc/motd").
+So I created a temp dir and created a file called "test;sh", so that when it tries to print the file it opens a shell.
+Created the shell it was easy to pick the password with leviathan3 access.
+
+--Key
+[REDACTED]

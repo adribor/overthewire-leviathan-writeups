@@ -1,0 +1,9 @@
+--Level Goal
+There is no information for this level, intentionally.
+
+--My Idea
+I started with using "ltrace" to see how the setuid will behave.
+I saw that he checked if the password was "snlprintf\n" so I just wrote "snlprintf" and pressed enter (enter is \n) and it gave me leviathan4 shell.
+
+--Key
+[REDACTED]

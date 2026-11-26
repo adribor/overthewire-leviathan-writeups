@@ -1,0 +1,10 @@
+--Level Goal
+There is no information for this level, intentionally.
+
+--My Idea
+I need to enter a 4 digit code in order to open a shell with leviathan7 privileges.
+To do it I used the brute force with the command "for i in {0000..9999}; do ./leviathan6 $i; done".
+When it found the correct code it opened a shell and I got the final key.
+
+--Key
+[READACTED]

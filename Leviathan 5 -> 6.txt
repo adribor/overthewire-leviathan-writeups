@@ -1,0 +1,8 @@
+--Level Goal
+There is no information for this level, intentionally.
+
+--My Idea
+I saw that the setuid called the file "/tmp/file.log" so I created a soft link between the password for leviathan6 and the file so that when it runs it will print the password.
+
+--Key
+[READACTED]
