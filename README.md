@@ -2,55 +2,54 @@
 
 [![OverTheWire](https://img.shields.io/badge/OverTheWire-Leviathan-purple?style=flat-square)](https://overthewire.org/wargames/leviathan/)
 [![Status](https://img.shields.io/badge/status-completed-brightgreen?style=flat-square)](#)
-[![Focus](https://img.shields.io/badge/focus-Linux_security-blue?style=flat-square)](#)
+[![Focus](https://img.shields.io/badge/focus-Linux%20security-blue?style=flat-square)](#)
 
-Personal solutions and notes for the [OverTheWire Leviathan](https://overthewire.org/wargames/leviathan/) wargame, covering levels 0 through 7.
+Personal solutions and learning notes for the [OverTheWire Leviathan](https://overthewire.org/wargames/leviathan/) wargame, covering the transitions from level 0 to level 7 (0 → 1 through 6 → 7).
 
-Each level has a separate text file describing the commands and reasoning used to obtain the next level's password. Password values are replaced with `[REDACTED]` so the writeups do not publish credentials.
+> **Spoiler warning:** These notes contain hints and solutions for all levels. Try each challenge yourself before opening its writeup.
 
-> **Spoiler warning:** This repository contains solutions and hints for every level. Try solving each level yourself before reading the corresponding writeup.
+## What I Practiced
 
-## Skills and Concepts Covered
+- Finding hidden files and enumerating challenge directories
+- Inspecting binaries with `strings` and tracing library calls with `ltrace`
+- Understanding how SUID programs behave in the challenge environment
+- Recognizing unsafe `PATH` and environment assumptions
+- Using symbolic links and reasoning about file paths
+- Exploring shell behavior and command substitution
+- Automating a bounded challenge task with a Bash loop
 
-- Hidden files and directory enumeration
-- Reading binary strings and tracing library calls
-- Using debugging tools such as `ltrace`
-- Identifying and exploiting SUID binaries
-- Abusing insecure `PATH` and environment configurations
-- Creating symbolic links
-- Working with command substitution and shell behavior
-- Automating brute-force attempts in a Bash loop
+## Writeups
 
-## Repository Structure
+Each file documents one transition. Open only the level you are currently working on if you want to avoid spoilers.
 
-```text
-overthewire-leviathan-writeups/
-├── README.md
-├── Leviathan 0 -> 1.txt
-├── Leviathan 1 -> 2.txt
-├── Leviathan 2 -> 3.txt
-├── Leviathan 3 -> 4.txt
-├── Leviathan 4 -> 5.txt
-├── Leviathan 5 -> 6.txt
-└── Leviathan 6 -> 7.txt
-```
-
-Level files are named according to the starting and destination levels.
+| Transition | Writeup |
+|---|---|
+| 0 → 1 | [Leviathan 0 → 1](<Leviathan 0 -> 1.txt>) |
+| 1 → 2 | [Leviathan 1 → 2](<Leviathan 1 -> 2.txt>) |
+| 2 → 3 | [Leviathan 2 → 3](<Leviathan 2 -> 3.txt>) |
+| 3 → 4 | [Leviathan 3 → 4](<Leviathan 3 -> 4.txt>) |
+| 4 → 5 | [Leviathan 4 → 5](<Leviathan 4 -> 5.txt>) |
+| 5 → 6 | [Leviathan 5 → 6](<Leviathan 5 -> 6.txt>) |
+| 6 → 7 | [Leviathan 6 → 7](<Leviathan 6 -> 7.txt>) |
 
 ## Useful Commands
 
 | Command | Purpose |
 |---|---|
-| `ltrace ./binary` | Trace calls made to shared libraries |
-| `strings ./binary` | Extract readable strings from a binary |
-| `ln -s /target /tmp/link` | Create a symbolic link |
-| `for i in {0000..9999}; do ./binary "$i"; done` | Test PIN values with a Bash loop |
-| `find . -type f -ls` | List files in a directory with detailed metadata |
+| `find . -type f -ls` | List files and metadata in the current challenge directory |
+| `strings <binary>` | Extract readable strings from a binary for inspection |
+| `ltrace <program>` | Observe calls a program makes to shared libraries in the lab |
+| `ln -s <target> <link>` | Create a symbolic link |
+| `for i in {0000..9999}; do <program> "$i"; done` | Automate a bounded input test in the challenge environment |
+
+## Passwords and Sensitive Data
+
+Challenge passwords are intentionally omitted or redacted. Do not publish credentials or private keys.
 
 ## Disclaimer
 
-These notes are for educational purposes. Apply the techniques only to systems and challenges for which you are authorized.
+This repository is for learning and documentation. Use these techniques only within OverTheWire or other environments where you have explicit authorization. Follow the platform's rules.
 
 ## Resources
 
-- [OverTheWire: Leviathan](https://overthewire.org/wargames/leviathan/)
+- [OverTheWire Leviathan](https://overthewire.org/wargames/leviathan/)
