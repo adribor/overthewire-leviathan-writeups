@@ -24,13 +24,13 @@ Each file documents one transition. Open only the level you are currently workin
 
 | Transition | Writeup |
 |---|---|
-| 0 → 1 | [Leviathan 0 → 1](<Leviathan 0 -> 1.txt>) |
-| 1 → 2 | [Leviathan 1 → 2](<Leviathan 1 -> 2.txt>) |
-| 2 → 3 | [Leviathan 2 → 3](<Leviathan 2 -> 3.txt>) |
-| 3 → 4 | [Leviathan 3 → 4](<Leviathan 3 -> 4.txt>) |
-| 4 → 5 | [Leviathan 4 → 5](<Leviathan 4 -> 5.txt>) |
-| 5 → 6 | [Leviathan 5 → 6](<Leviathan 5 -> 6.txt>) |
-| 6 → 7 | [Leviathan 6 → 7](<Leviathan 6 -> 7.txt>) |
+| 0 → 1 | [Leviathan 0 → 1](Leviathan%200%20-%3E%201.txt) |
+| 1 → 2 | [Leviathan 1 → 2](Leviathan%201%20-%3E%202.txt) |
+| 2 → 3 | [Leviathan 2 → 3](Leviathan%202%20-%3E%203.txt) |
+| 3 → 4 | [Leviathan 3 → 4](Leviathan%203%20-%3E%204.txt) |
+| 4 → 5 | [Leviathan 4 → 5](Leviathan%204%20-%3E%205.txt) |
+| 5 → 6 | [Leviathan 5 → 6](Leviathan%205%20-%3E%206.txt) |
+| 6 → 7 | [Leviathan 6 → 7](Leviathan%206%20-%3E%207.txt) |
 
 ## Useful Commands
 
